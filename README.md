@@ -2,6 +2,16 @@
 
 Aplicación full‑stack que implementa un flujo de pago con tarjeta (5 pantallas), respaldada por una API con arquitectura hexagonal (Ports & Adapters). Incluye Redux con persistencia, validaciones, Swagger y pruebas unitarias con Jest.
 
+##imagenes
+<img width="550" height="845" alt="1" src="https://github.com/user-attachments/assets/a14f1f44-d3e5-4a86-af81-94c4f7c29ba8" />
+
+<img width="703" height="900" alt="2" src="https://github.com/user-attachments/assets/4930c7e0-25e9-43d0-958b-87850361cd82" />
+
+<img width="654" height="884" alt="3" src="https://github.com/user-attachments/assets/0f46edd3-b515-4590-98d9-2301ed852e21" />
+
+<img width="563" height="532" alt="4" src="https://github.com/user-attachments/assets/e161d7bf-0a45-4d3c-b223-cebb91de911f" />
+
+
 ### Demo local
 
 - Frontend (Vite): `http://localhost:5173`
